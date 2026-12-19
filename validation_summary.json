@@ -1,0 +1,9 @@
+{
+  "validation_day": 4,
+  "train_rows": 2594461,
+  "train_searches": 75956,
+  "validation_rows": 646811,
+  "validation_searches": 19084,
+  "validation_searches_with_action": 6397,
+  "pctr_ndcg_at_10": 0.2635636164993221
+}
