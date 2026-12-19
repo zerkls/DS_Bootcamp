@@ -1,0 +1,20 @@
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Large source datasets
+train.csv.gz
+test.csv.gz
+sample_submission.csv
+
+# Generated model outputs
+submission.csv
+submission-top10.txt
+

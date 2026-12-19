@@ -1,0 +1,1 @@
+Содержимое submission-top10.txt из pack_submission.py служит ответом на этот шаг.
