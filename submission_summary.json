@@ -1,0 +1,42 @@
+{
+  "train_rows": 1052596,
+  "train_searches": 31292,
+  "test_rows": 979632,
+  "test_searches": 29368,
+  "feature_count": 39,
+  "iterations": 35,
+  "score_min": -0.7600955364720975,
+  "score_mean": -0.03409942051958489,
+  "score_max": 0.8396754570979279,
+  "submission_bytes": 69639908,
+  "packed_bytes": 262035,
+  "submission_sha256": "6e054810307970db1be8ea2b4432e40ee92119cdbab70f85a48015b38d3cdf15",
+  "packed_sha256": "8057bbb58e9022fb0e5d3476a4803335b76dd480fd3d72997ff0fe5e5711d156",
+  "training_seconds": 25.115339083000435,
+  "parameters": {
+    "objective": "lambdarank",
+    "metric": "ndcg",
+    "n_estimators": 35,
+    "learning_rate": 0.04,
+    "num_leaves": 31,
+    "min_child_samples": 200,
+    "subsample": 1.0,
+    "subsample_freq": 0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.2,
+    "reg_lambda": 2.0,
+    "cat_smooth": 20.0,
+    "cat_l2": 20.0,
+    "label_gain": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "lambdarank_truncation_level": 10,
+    "importance_type": "gain",
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbosity": -1
+  }
+}
